@@ -5299,7 +5299,7 @@ const EMAILS = [
     "id": 377
   },
   {
-    "from": "hrd.recr.scb@bis.gov.in",
+    "from": "Bureau of Indian Standards",
     "fromEmail": "hrd.recr.scb@bis.gov.in",
     "to": "719MM1041@nitrkl.ac.in",
     "subject": "Recruitment Confirmation – Allotment to the Post of Scientist ‘B’ | BIS",
