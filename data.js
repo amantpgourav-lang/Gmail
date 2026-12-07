@@ -5297,5 +5297,19 @@ const EMAILS = [
     "starred": false,
     "important": false,
     "id": 377
+  },
+  {
+    "from": "hrd.recr.scb@bis.gov.in",
+    "fromEmail": "hrd.recr.scb@bis.gov.in",
+    "to": "719MM1041@nitrkl.ac.in",
+    "subject": "Recruitment Confirmation – Allotment to the Post of Scientist ‘B’ | BIS",
+    "preview": "With reference to the recruitment and selection proceedings conducted by the Bureau of Indian Standa...",
+    "body": "Dear Mr. Aman Gourav Sethi,\n\nWith reference to the recruitment and selection proceedings conducted by the Bureau of Indian Standards (BIS), we are pleased to formally communicate that Mr. Aman Gourav Sethi has been selected and allotted the post of Scientist ‘B’ under the Scientific Cadre of the Bureau of Indian Standards.\n\nThis communication serves as an intimation of the recruitment outcome and the allotment of the aforementioned post. The subsequent administrative procedures relating to your appointment shall be undertaken by the competent authority in accordance with the applicable recruitment rules and service regulations of the Bureau.\n\n1. Appointment and Joining Formalities\n\nThe detailed Offer of Appointment, incorporating the applicable terms and conditions of service, remuneration particulars, service obligations and other relevant administrative provisions, shall be communicated separately.\n\nThe formal joining letter, along with the reporting instructions and allocation of the place of posting, is expected to be issued in the forthcoming weeks/months following completion of the necessary administrative and internal procedures.\n\n2. Pre-Joining Orientation and Training Programme\n\nAs part of the proposed appointment process, arrangements for a pre-joining orientation and training programme are envisaged prior to the commencement of official duties.\n\nThe programme is intended to familiarise the selected candidate with the organisational framework of the Bureau, its technical responsibilities, applicable Indian Standards, quality-assurance procedures, regulatory functions and other professional aspects associated with the responsibilities of the Scientist ‘B’ position.\n\nDetailed information regarding the training programme, including its proposed schedule, duration, mode of participation, venue and associated instructions, will be communicated separately.\n\n3. Further Administrative Communication\n\nAdditional information concerning the appointment process will be provided through subsequent correspondence. This will include:\n\n- Issuance of the detailed Offer of Appointment.\n- Pre-joining orientation and training schedule.\n- Allocation of place of posting and reporting authority.\n- Proposed date of joining and reporting instructions.\n- Document verification and submission of requisite certificates.\n- Other administrative and service-related formalities.\n\nAll relevant information concerning the appointment, training arrangements and joining procedures is expected to be shared in the forthcoming weeks. You are advised to keep your registered email address and contact details active and regularly monitor them for further communications.\n\n4. Concluding Remarks\n\nThe Bureau looks forward to your association with its scientific and technical activities and wishes you success in your forthcoming professional responsibilities.\n\nWe congratulate you on the selection and allotment described in this communication.\n\nYours sincerely,\n\nRecruitment & Establishment Division\nBureau of Indian Standards (BIS)\nMinistry of Consumer Affairs, Food & Public Distribution\nGovernment of India",
+    "label": "Primary",
+    "date": "2026-12-07T10:05:00",
+    "read": false,
+    "starred": false,
+    "important": false,
+    "id": 378
   }
 ];
