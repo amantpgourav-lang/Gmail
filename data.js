@@ -5309,7 +5309,7 @@ const EMAILS = [
     "date": "2026-12-07T10:05:00",
     "read": false,
     "starred": false,
-    "important": false,
+    "important": true,
     "id": 378
   }
 ];
