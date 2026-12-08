@@ -5311,5 +5311,19 @@ const EMAILS = [
     "starred": false,
     "important": true,
     "id": 378
+  },
+  {
+    "id": 379,
+    "from": "Training and Human Resource Development Division",
+    "fromEmail": "recruitment@vizagsteel.com",
+    "to": "719MM1041@nitrkl.ac.in",
+    "subject": "Online Training Session 05 – 8th and 9th December 2026 | RINL",
+    "preview": "This is to inform you that the next online training session (Session 05) has been scheduled as per the following details...",
+    "body": "Dear Trainees,\n\nGreetings from Rashtriya Ispat Nigam Limited (RINL).\n\nThis is to inform you that the next online training session (Session 05) has been scheduled as per the following details:\n\nTraining Details:\n\n- Trainer: Mr. Sreenivas Rao\n- Date: 8th and 9th December 2026\n- Time: 12:00 PM to 4:00 PM IST\n- Mode: Online\n- Meeting Link: The Google Meet link will be shared shortly.\n\nImportant Instructions:\n\n1. Attendance is mandatory for all participants on both days.\n2. Participants are requested to join the session on time using their registered email IDs.\n3. Ensure a stable internet connection throughout the training.\n4. Participants are expected to maintain professional conduct and actively participate in the sessions.\n5. Any unavoidable absence must be communicated in advance with a valid reason.\n\nAll trainees are requested to make the necessary arrangements and ensure their availability for both training days.\n\nFurther details, including the meeting link, will be communicated shortly.\n\nWe look forward to your active participation.\n\nRegards,\nTraining and Human Resource Development Division\nRashtriya Ispat Nigam Limited (RINL)\nVisakhapatnam Steel Plant",
+    "label": "Primary",
+    "date": "2026-12-08T08:00:00",
+    "read": false,
+    "starred": false,
+    "important": true
   }
 ];
