@@ -5325,5 +5325,19 @@ const EMAILS = [
     "read": false,
     "starred": false,
     "important": true
+  },
+  {
+    "id": 380,
+    "from": "BIS HRD",
+    "fromEmail": "recruitment@bis.gov.in",
+    "to": "719MM1041@nitrkl.ac.in",
+    "subject": "Schedule of Individual Interaction Regarding Posting, Training and Joining Formalities – 9 December 2026",
+    "preview": "The Bureau of Indian Standards (BIS) wishes to inform you that an individual interaction with Shri Sanjiv Maini, Head-MTD & Scientist-F, ...",
+    "body": "Dear Mr. Aman Gourav Sethi,\n\nThe Bureau of Indian Standards (BIS) wishes to inform you that an individual interaction with Shri Sanjiv Maini, Head-MTD & Scientist-F, Metallurgical Engineering Division, Bureau of Indian Standards, has been scheduled to discuss matters concerning your prospective appointment and the subsequent joining process.\n\nThe details of the scheduled interaction are provided below:\n\n1. Interaction Schedule\n\n- Date: 9 December 2026\n- Commencement: 10:00 AM onwards\n- Mode: Microsoft Teams (Online)\n- Duration: Approximately 20–30 minutes per candidate\n- Interacting Official: Shri Sanjiv Maini, Head-MTD & Scientist-F, Metallurgical Engineering Division, BIS.\n\n2. Matters to Be Discussed\n\nThe interaction will primarily cover the following aspects:\n\n- Proposed posting and departmental allocation.\n- Initial training period and training schedule.\n- Training structure, orientation and departmental responsibilities.\n- Joining procedure and expected date of commencement.\n- Required documentation and pre-joining formalities.\n- Other administrative and service-related matters concerning the proposed appointment.\n\n3. Microsoft Teams Meeting Instructions\n\n- The official Microsoft Teams meeting link will be shared shortly through a separate communication.\n- Candidates will be admitted to the meeting one by one, in the sequence determined by the concerned officials.\n- Upon joining, you are requested to remain in the virtual waiting room until you are admitted.\n- Candidates are advised to wait for their respective turns. The concerned officials will individually allow participants to enter the meeting.\n- Each interaction is expected to last approximately 20–30 minutes.\n\n4. Important Instructions\n\n- You are requested to remain available from 10:00 AM onwards until your interaction is completed.\n- Ensure a stable internet connection and a suitable environment for the online interaction.\n- Keep your relevant academic, recruitment and personal documentation readily available for reference.\n- Please maintain the confidentiality of this communication and the information contained herein. The contents of this communication should not be circulated or shared with any unauthorised individual.\n\nYou are requested to take due note of the above instructions and ensure your availability for the scheduled interaction.\n\nRegards,\n\nRecruitment & Establishment Division\nBureau of Indian Standards (BIS)\nGovernment of India",
+    "label": "Primary",
+    "date": "2026-12-08T21:00:00",
+    "read": false,
+    "starred": false,
+    "important": true
   }
 ];
